@@ -1,0 +1,190 @@
+format 224
+
+classinstance 128125 class_ref 141823 // Utilisateur
+  name ""   xyz 116.4 25.4 2000 life_line_z 2005
+classinstance 128381 class_ref 134911 // Documentation
+  name ""   xyz 670.4 23 2000 life_line_z 2005
+classinstance 128509 class_ref 155007 // FenetreAffichageDocumentation
+  name ""   xyz 338.4 27.2 2000 life_line_z 2005
+fragment 129149 "alt"
+  xyzwh 33 404.2 1996 756 552
+  separator 1630
+  separator 4007
+end
+fragment 130301 "alt"
+  xyzwh 337.2 726.4 2000 416 196
+  separator 4793
+end
+textcanvas 131709 "appuie sur le bouton \"imprimer\""
+  xyzwh 205.2 75.2 2020 176 15
+textcanvas 131837 "affiche la fenetre permettant le choix de l'imprimante"
+  xyzwh 160.2 104.2 2020 246 27
+textcanvas 131965 "ferme la fenêtre "
+  xyzwh 225.4 419 2020 89 19
+textcanvas 132093 "configure l'impression et valide"
+  xyzwh 194.8 636.4 2020 171 14
+textcanvas 132221 "Impression()"
+  xyzwh 479 668.4 2020 203 13
+textcanvas 132349 "Notifie(msg)"
+  xyzwh 463.8 781.2 2005 75 15
+textcanvas 132477 "Notifie(msg)"
+  xyzwh 465.6 870.2 2005 72 15
+textcanvas 132605 "msg = \"erreur lors de l'impression\" + err"
+  xyzwh 458.2 749 2025 224 22
+textcanvas 132733 "msg = \"La documentation à été imprimé\""
+  xyzwh 459 838 2025 213 15
+fragment 132861 "alt"
+  xyzwh 9.2 166.2 1995 801 817
+  separator 947
+end
+textcanvas 133757 "ferme la fenetre"
+  xyzwh 242 176.2 2025 78 13
+textcanvas 133885 "appuie sur le bouton \"suivant\""
+  xyzwh 215.2 263.2 2025 156 19
+textcanvas 134397 "la fenetre change de contenu et permet la configuration de l'impression"
+  xyzwh 190 315.8 2025 212 36
+textcanvas 134909 "appuie sur le bouton \"retour\""
+  xyzwh 210.4 529.6 2025 159 14
+textcanvas 135165 "le fenetre revient au contenu d'avant et annule l'opération"
+  xyzwh 183.8 565.8 2025 210 27
+textcanvas 135421 "[Revient a la fenetre d'avant]"
+  xyzwh 40.8 503.2 2001 97 29
+textcanvas 135549 "[Configure l'impression]"
+  xyzwh 40.6 636 2001 102 29
+textcanvas 135677 "[Selectionne l'imprimante]"
+  xyzwh 15.2 252.8 2001 138 37
+textcanvas 137597 "[echec de 
+l'impression]"
+  xyzwh 349.2 753.6 2005 62 38
+textcanvas 137725 "[réussite de 
+l'impression]"
+  xyzwh 347.1 833.9 2005 62 38
+durationcanvas 128637 classinstance_ref 128125 // :Utilisateur
+  xyzwh 138 90.2 2010 11 56
+end
+durationcanvas 128765 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 89.6 2010 11 64
+end
+durationcanvas 129277 classinstance_ref 128125 // :Utilisateur
+  xyzwh 138 428.2 2010 11 40
+end
+durationcanvas 129405 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 428 2010 11 25
+end
+durationcanvas 129661 classinstance_ref 128125 // :Utilisateur
+  xyzwh 138 635.6 2010 11 48
+end
+durationcanvas 129789 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 640.8 2010 11 61
+end
+durationcanvas 130045 classinstance_ref 128381 // :Documentation
+  xyzwh 708 613.4 2010 11 102
+end
+durationcanvas 132989 classinstance_ref 128125 // :Utilisateur
+  xyzwh 138 184.6 2015 11 34
+end
+durationcanvas 133117 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 185.2 2015 11 26
+end
+durationcanvas 133373 classinstance_ref 128125 // :Utilisateur
+  xyzwh 138 273.8 2015 11 40
+end
+durationcanvas 133501 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 277.6 2015 11 89
+end
+durationcanvas 134141 classinstance_ref 128125 // :Utilisateur
+  xyzwh 138 342 2015 11 27
+end
+durationcanvas 134525 classinstance_ref 128125 // :Utilisateur
+  xyzwh 138 524.6 2015 11 89
+end
+durationcanvas 134653 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 533.2 2015 11 72
+end
+durationcanvas 136317 classinstance_ref 128381 // :Documentation
+  xyzwh 708 754.4 2015 11 40
+end
+durationcanvas 136445 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 753.6 2015 11 59
+  overlappingdurationcanvas 136701
+    xyzwh 424 774.2 2025 11 32
+  end
+end
+durationcanvas 136957 classinstance_ref 128381 // :Documentation
+  xyzwh 708 850.8 2015 11 32
+end
+durationcanvas 137085 classinstance_ref 128509 // :FenetreAffichageDocumentation
+  xyzwh 418 850.2 2015 11 60
+  overlappingdurationcanvas 137341
+    xyzwh 424 872.2 2025 11 25
+  end
+end
+msg 128893 asynchronous
+  from durationcanvas_ref 128637
+  to durationcanvas_ref 128765
+  yz 91 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 129021 return
+  from durationcanvas_ref 128765
+  to durationcanvas_ref 128637
+  yz 126 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 129533 asynchronous
+  from durationcanvas_ref 129277
+  to durationcanvas_ref 129405
+  yz 431 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 129917 asynchronous
+  from durationcanvas_ref 129661
+  to durationcanvas_ref 129789
+  yz 648 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 130173 asynchronous
+  from durationcanvas_ref 129789
+  to durationcanvas_ref 130045
+  yz 679 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 133245 asynchronous
+  from durationcanvas_ref 132989
+  to durationcanvas_ref 133117
+  yz 186 2020 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 133629 asynchronous
+  from durationcanvas_ref 133373
+  to durationcanvas_ref 133501
+  yz 279 2020 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 134269 return
+  from durationcanvas_ref 133501
+  to durationcanvas_ref 134141
+  yz 344 2020 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 134781 asynchronous
+  from durationcanvas_ref 134525
+  to durationcanvas_ref 134653
+  yz 542 2020 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 135037 return
+  from durationcanvas_ref 134653
+  to durationcanvas_ref 134525
+  yz 592 2020 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 136573 return
+  from durationcanvas_ref 136317
+  to durationcanvas_ref 136445
+  yz 758 2030 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 136829 asynchronous
+  to durationcanvas_ref 136701
+  yz 703 2030 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 137213 return
+  from durationcanvas_ref 136957
+  to durationcanvas_ref 137085
+  yz 852 2030 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 137469 asynchronous
+  to durationcanvas_ref 137341
+  yz 786 2030 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+end

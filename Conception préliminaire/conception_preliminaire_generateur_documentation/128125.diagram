@@ -2,13 +2,17 @@ format 224
 
 subject 128125 "Generateur de documentation"
   xyzwh 67.8 73.2 2000 629 394
-classcanvas 128253 class_ref 128125 // Utilisateur
+classcanvas 128127 class_ref 141823 // Utilisateur
   simpleclassdiagramsettings end
-  xyz 9.8 149.6 2000
+  xyz 5 164 3010
 end
-classcanvas 131325 class_ref 128253 // SystemeExploitation
+classcanvas 128383 class_ref 141567 // SystemeExploitation
   simpleclassdiagramsettings end
-  xyz 722.2 226.6 2000
+  xyz 719 246 2000
+end
+classcanvas 128895 class_ref 141695 // ServeurMessagerie
+  simpleclassdiagramsettings end
+  xyz 729 397 2000
 end
 usecasecanvas 133885 usecase_ref 128637 // Creer la documentation
   xyzwh 109 174 3005 64 32 label_xy 85 206
@@ -34,10 +38,6 @@ textcanvas 138109 "<<extend>>"
   xyzwh 366 309 3016 66 13
 textcanvas 138237 "<<extend>>"
   xyzwh 328 375 3016 66 13
-classcanvas 140541 class_ref 128381 // ServeurMessagerie
-  simpleclassdiagramsettings end
-  xyz 732.8 392.8 2000
-end
 usecasecanvas 141053 usecase_ref 128125 // Importer projet
   xyzwh 219 126 3005 64 32 label_xy 214 158
 end
@@ -50,8 +50,16 @@ usecasecanvas 142077 usecase_ref 136573 // Supprimer la documentation
 end
 textcanvas 142333 "<<extend>>"
   xyzwh 322 223 3016 66 13
-line 135293 ----
-  from ref 135165 z 3006 to ref 131325
+line 128255 ----
+  from ref 128127 z 3011 to ref 133885
+line 128511 ----
+  from ref 142077 z 3006 to ref 128383
+line 128639 ----
+  from ref 135165 z 3006 to ref 128383
+line 128767 ----
+  from ref 137597 z 3006 to ref 128383
+line 129023 ----
+  from ref 137725 z 3006 to ref 128895
 line 137341 ----
   from ref 133885 z 3011 to ref 136829
 simplerelationcanvas 138621 simplerelation_ref 130045
@@ -66,18 +74,10 @@ end
 simplerelationcanvas 141309 simplerelation_ref 131197
   from ref 141053 z 3006 to ref 133885
 end
-line 141437 ----
-  from ref 128253 z 3006 to ref 133885
 simplerelationcanvas 142205 simplerelation_ref 137853
   from ref 142077 z 3011 to ref 136829
 end
-line 142461 ----
-  from ref 142077 z 3006 to ref 131325
 simplerelationcanvas 142589 simplerelation_ref 144381
   from ref 135165 z 3011 to ref 136829
 end
-line 142717 ----
-  from ref 137597 z 3006 to ref 131325
-line 142845 ----
-  from ref 137725 z 3006 to ref 140541
 end

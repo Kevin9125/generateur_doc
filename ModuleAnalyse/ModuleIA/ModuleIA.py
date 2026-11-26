@@ -1,14 +1,15 @@
 from torch import nn, Dataset
 
 
-class ModuleIA(nn.Module):
+class ModeleIA(nn.Module):
     def __init__(self):
         pass
     
-    def train(self, fonction_perte, donnees_entrainement, ):
+    #fonction permettant d'entrainer le modèle sur un jeu de données en particulier
+    def train(self, fonction_perte, donnees_entrainement, algo_optimisation):
         pass
 
-    def save_model(self):
+    def save_state(self):
         pass
 
 class CreationDonneesEntrainementIA:

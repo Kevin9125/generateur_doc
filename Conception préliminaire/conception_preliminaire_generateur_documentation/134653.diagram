@@ -1,0 +1,152 @@
+format 224
+
+classinstance 128125 class_ref 134911 // Documentation
+  name ""   xyz 552 11 2000 life_line_z 2000
+classinstance 128253 class_ref 155007 // FenetreAffichageDocumentation
+  name ""   xyz 280 5 2000 life_line_z 2000
+classinstance 128381 class_ref 141823 // Utilisateur
+  name ""   xyz 97 7 2000 life_line_z 2000
+textcanvas 128893 "clique sur le bouton \"partager\""
+  xyzwh 158 66 2020 146 13
+textcanvas 129277 "affiche une fenetre affichant la liste des medias disponibles"
+  xyzwh 144 98 2030 213 43
+fragment 130045 "alt"
+  xyzwh 0 169 1990 824 438
+  separator 1708
+end
+textcanvas 130557 "ferme la fenetre"
+  xyzwh 197 181 2020 78 13
+textcanvas 131325 "configure le media "
+  xyzwh 202 262 2020 90 13
+textcanvas 131453 "Partager(media)"
+  xyzwh 406 291 2020 150 13
+textcanvas 131837 "demande de partage au media sélectionner"
+  xyzwh 611 308 2020 122 35
+fragment 131965 "alt"
+  xyzwh 4 376 1995 799 195
+  separator 4953
+end
+textcanvas 132477 "err"
+  xyzwh 656 377 2020 47 15
+textcanvas 133245 "msg = \"Le partage à echoué\" + err"
+  xyzwh 393 392 2020 168 15
+textcanvas 133757 "ok"
+  xyzwh 657 475 2001 24 15
+textcanvas 134141 "msg = \"partage réussit\""
+  xyzwh 419 489 2020 114 13
+textcanvas 134909 "Notifie(msg)"
+  xyzwh 402 421 2030 58 13
+textcanvas 135293 "Notifie(msg)"
+  xyzwh 399 516 2030 58 13
+textcanvas 135421 "[l'utilisateur annule l'opération]"
+  xyzwh 9 199 2000 104 46
+textcanvas 135549 "[l'utilisateur configure le media]"
+  xyzwh 10 263 2000 104 46
+textcanvas 135677 "[echec du partage]"
+  xyzwh 15 397 2000 96 20
+textcanvas 135805 "[reussite du partage]"
+  xyzwh 12 480 2000 104 20
+durationcanvas 128509 classinstance_ref 128381 // :Utilisateur
+  xyzwh 119 78 2010 11 78
+  overlappingdurationcanvas 129021
+    xyzwh 125 120 2020 11 25
+  end
+end
+durationcanvas 128637 classinstance_ref 128253 // :FenetreAffichageDocumentation
+  xyzwh 360 78 2010 11 81
+end
+durationcanvas 130173 classinstance_ref 128381 // :Utilisateur
+  xyzwh 119 194 2010 11 42
+end
+durationcanvas 130301 classinstance_ref 128253 // :FenetreAffichageDocumentation
+  xyzwh 360 194 2010 11 27
+end
+durationcanvas 130685 classinstance_ref 128381 // :Utilisateur
+  xyzwh 119 274 2010 11 40
+end
+durationcanvas 130813 classinstance_ref 128253 // :FenetreAffichageDocumentation
+  xyzwh 360 275 2010 11 51
+end
+durationcanvas 131069 classinstance_ref 128125 // :Documentation
+  xyzwh 590 304 2010 11 52
+end
+durationcanvas 132093 classinstance_ref 128125 // :Documentation
+  xyzwh 590 388 2010 11 36
+end
+durationcanvas 132989 classinstance_ref 128253 // :FenetreAffichageDocumentation
+  xyzwh 360 402 2010 11 53
+  overlappingdurationcanvas 134653
+    xyzwh 366 422 2020 11 25
+  end
+end
+durationcanvas 133373 classinstance_ref 128125 // :Documentation
+  xyzwh 590 484 2010 11 35
+end
+durationcanvas 133885 classinstance_ref 128253 // :FenetreAffichageDocumentation
+  xyzwh 360 493 2010 11 55
+  overlappingdurationcanvas 135037
+    xyzwh 366 517 2020 11 25
+  end
+end
+lostfoundmsgsupport 131581 xyz 757 339 2015
+lostfoundmsgsupport 132221 xyz 759 390 2015
+lostfoundmsgsupport 133501 xyz 773 488 2015
+msg 128765 asynchronous
+  from durationcanvas_ref 128509
+  to durationcanvas_ref 128637
+  yz 79 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 129149 asynchronous
+  from durationcanvas_ref 128637
+  to durationcanvas_ref 129021
+  yz 122 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 130429 asynchronous
+  from durationcanvas_ref 130173
+  to durationcanvas_ref 130301
+  yz 194 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 130941 asynchronous
+  from durationcanvas_ref 130685
+  to durationcanvas_ref 130813
+  yz 275 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 131197 asynchronous
+  from durationcanvas_ref 130813
+  to durationcanvas_ref 131069
+  yz 304 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 131709 lost_asynchronous
+  from durationcanvas_ref 131069
+  to lostfoundmsgsupport_ref 131581
+  yz 337 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 132349 found_asynchronous
+  from lostfoundmsgsupport_ref 132221
+  to durationcanvas_ref 132093
+  yz 388 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 133117 return
+  from durationcanvas_ref 132093
+  to durationcanvas_ref 132989
+  yz 403 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 133629 found_asynchronous
+  from lostfoundmsgsupport_ref 133501
+  to durationcanvas_ref 133373
+  yz 486 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 134013 return
+  from durationcanvas_ref 133373
+  to durationcanvas_ref 133885
+  yz 498 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 134781 synchronous
+  to durationcanvas_ref 134653
+  yz 422 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 135165 asynchronous
+  to durationcanvas_ref 135037
+  yz 518 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+end

@@ -1,0 +1,122 @@
+format 224
+
+classinstance 128127 class_ref 155007 // FenetreAffichageDocumentation
+  name ""   xyz 402 4 2000 life_line_z 2000
+classinstance 128255 class_ref 141823 // Utilisateur
+  name ""   xyz 157 4 2000 life_line_z 2000
+textcanvas 128767 "clique sur le bouton \"supprimer\""
+  xyzwh 237 39 2020 151 13
+textcanvas 128895 "Suppression()"
+  xyzwh 521 208 2020 138 13
+textcanvas 129407 "demande la confirmation de l'utilisateur"
+  xyzwh 226 74 2030 186 13
+fragment 129535 "alt"
+  xyzwh 48 119 1975 758 326
+  separator 1917
+end
+textcanvas 131071 "clique sur le bouton \"annuler\""
+  xyzwh 262 128 2020 155 16
+textcanvas 131199 "clique sur le bouton \"confirmer\""
+  xyzwh 266 192 2020 149 13
+textcanvas 131327 "[annule l'operation]"
+  xyzwh 58 144 2000 93 13
+textcanvas 131455 "[confirme l'operation]"
+  xyzwh 58 192 2000 108 15
+fragment 131583 "alt"
+  xyzwh 70 248 1980 725 176
+  separator 5000
+end
+textcanvas 132735 "[n'arrive pas a supprimer le fichier a cause des droits]"
+  xyzwh 79 272 2000 104 47
+textcanvas 132863 "[Suppression reussit]"
+  xyzwh 77 339 2000 104 31
+textcanvas 132991 "msg = \"echec de la suppression de la documentation\" + err"
+  xyzwh 513 249 2020 192 33
+textcanvas 133119 "Notifie(msg)"
+  xyzwh 514 389 2020 70 20
+classinstance 133503 class_ref 134911 // Documentation
+  name ""   xyz 704 4 2000 life_line_z 2000
+textcanvas 134271 "Notifie(msg)"
+  xyzwh 518 309 2020 69 15
+textcanvas 134655 "msg = \"documentation supprimé\""
+  xyzwh 546 340 2020 158 13
+durationcanvas 128383 classinstance_ref 128255 // :Utilisateur
+  xyzwh 179 51 2010 11 58
+end
+durationcanvas 128511 classinstance_ref 128127 // :FenetreAffichageDocumentation
+  xyzwh 482 54 2010 11 54
+end
+durationcanvas 130047 classinstance_ref 128255 // :Utilisateur
+  xyzwh 179 139 2010 11 25
+end
+durationcanvas 130175 classinstance_ref 128127 // :FenetreAffichageDocumentation
+  xyzwh 482 139 2010 11 26
+end
+durationcanvas 130431 classinstance_ref 128255 // :Utilisateur
+  xyzwh 179 198 2010 11 25
+end
+durationcanvas 130559 classinstance_ref 128127 // :FenetreAffichageDocumentation
+  xyzwh 482 177 2010 11 67
+end
+durationcanvas 132479 classinstance_ref 128127 // :FenetreAffichageDocumentation
+  xyzwh 482 301 2010 11 26
+end
+durationcanvas 133247 classinstance_ref 128127 // :FenetreAffichageDocumentation
+  xyzwh 482 387 2010 11 25
+end
+durationcanvas 133631 classinstance_ref 133503 // :Documentation
+  xyzwh 742 219 2010 11 84
+end
+durationcanvas 133887 classinstance_ref 133503 // :Documentation
+  xyzwh 742 350 2010 11 40
+end
+durationcanvas 134015 classinstance_ref 128127 // :FenetreAffichageDocumentation
+  xyzwh 482 350 2010 11 25
+end
+durationcanvas 134399 classinstance_ref 128127 // :FenetreAffichageDocumentation
+  xyzwh 482 268 2010 11 25
+end
+msg 128639 asynchronous
+  from durationcanvas_ref 128383
+  to durationcanvas_ref 128511
+  yz 54 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 129279 return
+  from durationcanvas_ref 128511
+  to durationcanvas_ref 128383
+  yz 85 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 130303 asynchronous
+  from durationcanvas_ref 130047
+  to durationcanvas_ref 130175
+  yz 139 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 130687 asynchronous
+  from durationcanvas_ref 130431
+  to durationcanvas_ref 130559
+  yz 204 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 132607 asynchronous
+  to durationcanvas_ref 132479
+  yz 309 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 133375 asynchronous
+  to durationcanvas_ref 133247
+  yz 390 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 133759 asynchronous
+  from durationcanvas_ref 130559
+  to durationcanvas_ref 133631
+  yz 219 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 134143 return
+  from durationcanvas_ref 133887
+  to durationcanvas_ref 134015
+  yz 350 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 134527 return
+  from durationcanvas_ref 133631
+  to durationcanvas_ref 134399
+  yz 275 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+end

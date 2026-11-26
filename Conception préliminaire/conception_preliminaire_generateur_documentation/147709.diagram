@@ -1,0 +1,32 @@
+format 224
+
+deploymentnodecanvas 128125 deploymentnode_ref 128125 // PC
+  xyzwh 52 69 2000 275 171
+end
+deploymentnodecanvas 128253 deploymentnode_ref 128253 // Serveur
+  xyzwh 603 65 2000 205 177
+end
+deploymentnodecanvas 128381 deploymentnode_ref 128381 // Switch
+  xyzwh 364 405 2000 111 43
+end
+deploymentnodecanvas 128509 deploymentnode_ref 128509 // Windows 10
+  xyzwh 76 105 2000 205 123
+end
+artifactcanvas 128637 artifact_ref 128125 // Application
+  xyz 103 148 2005
+end
+artifactcanvas 129021 artifact_ref 128253 // API
+  xyz 633 108 2005
+end
+artifactcanvas 129149 artifact_ref 128381 // Module d'analyse
+  xyz 635 168 2005
+end
+textcanvas 129277 "TCP/IP - HTTP"
+  xyzwh 321 298 2006 69 13
+textcanvas 129405 "TCP/IP - HTTP"
+  xyzwh 483.5 284.5 2006 69 13
+line 128765 ----
+  from ref 128125 z 2001 to ref 128381
+line 128893 ----
+  from ref 128253 z 2001 to ref 128381
+end
