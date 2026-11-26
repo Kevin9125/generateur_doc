@@ -1,7 +1,86 @@
 format 224
 
-classinstance 128127 class_ref 128127 // Ihm
-  name ""   xyz 139 4 2000 life_line_z 2000
-classinstance 128255 class_ref 128255 // Controle
-  name ""   xyz 360 5 2000 life_line_z 2000
+textcanvas 128895 "ReceptionDocumentations
+(documentations)"
+  xyzwh 265 36 2020 132 27
+fragment 129023 "loop"
+  xyzwh 116 103 1995 324 97
+end
+textcanvas 129151 "[pour chaque documentation]"
+  xyzwh 147 116 2020 77 35
+textcanvas 129535 "CreationIconeDocumentation
+(documentation)"
+  xyzwh 270 111 2000 153 30
+classinstance 129663 class_ref 128255 // Controle
+  name ""   xyz 387 4 2000 life_line_z 2000
+classinstance 130815 class_ref 154879 // FenetrePrincipale
+  name ""   xyz 186 4 2000 life_line_z 2000
+textcanvas 131839 "MettreAJourAffichage()"
+  xyzwh 269 154 2000 114 13
+classinstance 131967 class_ref 141823 // Utilisateur
+  name ""   xyz 62 6 2000 life_line_z 2000
+classinstance 132607 class_ref 128127 // GestionnaireFenetres
+  name ""   xyz 504 4 2000 life_line_z 2000
+classinstance 132735 class_ref 155007 // FenetreAffichageDocumentation
+  name ""   xyz 652 4 2000 life_line_z 2000
+textcanvas 133375 "clique sur une icone"
+  xyzwh 109 205 2020 94 13
+textcanvas 133503 "AffichageDocumentation
+(documentation)"
+  xyzwh 256 211 2020 134 38
+textcanvas 133631 "FenetreAffichageDocumentation
+(documentation)"
+  xyzwh 577 226 2025 158 38
+durationcanvas 130943 classinstance_ref 129663 // :Controle
+  xyzwh 410 52 2010 11 38
+end
+durationcanvas 131071 classinstance_ref 130815 // :FenetrePrincipale
+  xyzwh 230 52 2010 11 135
+  overlappingdurationcanvas 131327
+    xyzwh 236 115 2020 11 25
+  end
+  overlappingdurationcanvas 131583
+    xyzwh 236 156 2020 11 25
+  end
+end
+durationcanvas 132095 classinstance_ref 131967 // :Utilisateur
+  xyzwh 84 212 2010 11 41
+end
+durationcanvas 132223 classinstance_ref 130815 // :FenetrePrincipale
+  xyzwh 230 213 2010 11 69
+end
+durationcanvas 132863 classinstance_ref 132607 // :GestionnaireFenetres
+  xyzwh 558 235 2010 11 38
+end
+durationcanvas 133119 classinstance_ref 132735 // :FenetreAffichageDocumentation
+  xyzwh 732 254 2010 11 25
+end
+msg 131199 asynchronous
+  from durationcanvas_ref 130943
+  to durationcanvas_ref 131071
+  yz 60 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 131455 asynchronous
+  to durationcanvas_ref 131327
+  yz 116 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+reflexivemsg 131711 asynchronous
+  to durationcanvas_ref 131583
+  yz 157 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 132351 asynchronous
+  from durationcanvas_ref 132095
+  to durationcanvas_ref 132223
+  yz 213 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 132991 asynchronous
+  from durationcanvas_ref 132223
+  to durationcanvas_ref 132863
+  yz 235 2015 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 133247 asynchronous
+  from durationcanvas_ref 132863
+  to durationcanvas_ref 133119
+  yz 254 2020 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
 end

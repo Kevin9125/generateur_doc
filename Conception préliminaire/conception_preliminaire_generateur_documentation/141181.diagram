@@ -1,0 +1,71 @@
+format 224
+
+componentcanvas 128893 component_ref 128637 // Application
+  
+  xyzwh 116.5 39.5 2005 571 238
+end
+componentcanvas 129533 component_ref 135421 // Module IA
+  
+  xyzwh 493.5 517.5 2000 189 122
+end
+componentcanvas 129661 component_ref 135549 // AnalyseurCode
+  
+  xyzwh 151 521.5 2000 177 131
+end
+arrowjunctioncanvas 134141 class_ref 128125 // DonneesProjet
+  xyz 201 374 3005 label_xy 175 392
+arrowjunctioncanvas 134397 class_ref 128381 // FichiersProjet
+  xyz 290.5 374 3005 label_xy 267 392
+arrowjunctioncanvas 134909 class_ref 128509 // DonneesFichiers
+  xyz 414 546.5 3005 label_xy 383 565
+arrowjunctioncanvas 135165 class_ref 128125 // DonneesProjet
+  xyz 408.5 598 3005 label_xy 382 616
+componentcanvas 137341 component_ref 136189 // AnalyseurRepertoire
+  
+  xyzwh 187 158 2010 168 50
+end
+componentcanvas 137469 component_ref 136317 // VerificationDocumentation
+  
+  xyzwh 479 86 3011 163 50
+end
+componentcanvas 137853 component_ref 136445 // AfficheurDocumentation
+  
+  xyzwh 194.5 87.5 2015 153 48
+end
+arrowjunctioncanvas 137981 class_ref 128253 // Repertoire
+  xyz 44.5 174 3005 label_xy 28 192
+arrowjunctioncanvas 138237 class_ref 134911 // Documentation
+  xyz 515.2 312.7 3011 label_xy 488 331
+arrowjunctioncanvas 138493 class_ref 134911 // Documentation
+  xyz 401 104 3005 label_xy 374 122
+componentcanvas 141309 component_ref 135165 // Module Analyse
+  
+  xyzwh 48.2 439.5 1995 730 270
+end
+line 134269 ---( decenter_begin 321
+  from ref 129661 z 3006 to ref 134141
+line 134525 ---( decenter_begin 828
+  from ref 129661 z 3006 to ref 134397
+line 135037 ---( decenter_begin 300
+  from ref 129533 z 3006 to ref 134909
+line 135293 ---( decenter_begin 722
+  from ref 129533 z 3006 to ref 135165
+line 135549 ---O decenter_begin 293
+  from ref 129661 z 3006 to ref 134909
+line 135677 ---O decenter_begin 675
+  from ref 129661 z 3006 to ref 135165
+line 138109 ---(
+  from ref 137341 z 3006 to ref 137981
+line 138365 ---( decenter_begin 287
+  from ref 137469 z 3012 to ref 138237
+line 138621 ---(
+  from ref 137853 z 3006 to ref 138493
+line 139389 ---O
+  from ref 137469 z 3012 to ref 138493
+line 141565 ---O decenter_begin 182
+  from ref 129533 z 3012 to ref 138237
+line 141821 ---O decenter_begin 698
+  from ref 137341 z 3006 to ref 134397
+line 141949 ---O decenter_begin 172
+  from ref 137341 z 3006 to ref 134141
+end

@@ -13,6 +13,7 @@
     <Name>ModuleAnalyse</Name>
     <RootNamespace>generateur_doc</RootNamespace>
     <IsWindowsApplication>False</IsWindowsApplication>
+    <TestFramework>unittest</TestFramework>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <DebugSymbols>true</DebugSymbols>
@@ -25,7 +26,7 @@
   <ItemGroup>
     <Compile Include="core\AnalyseurCode.py" />
     <Compile Include="core\ModuleAnalyse.py" />
-    <Compile Include="core\ModuleIA.py" />
+    <Compile Include="ModuleIA\ModuleIA.py" />
     <Compile Include="core\Parsers.py" />
     <Compile Include="core\Result.py" />
     <Compile Include="core\__init__.py" />
@@ -43,7 +44,8 @@
     <Folder Include="Conception préliminaire\Diagrammes\Sequences\" />
     <Folder Include="core\" />
     <Folder Include="core\__pycache__\" />
-    <Folder Include="entrainement_ia\" />
+    <Folder Include="ModuleIA\entrainement_ia\" />
+    <Folder Include="ModuleIA\" />
     <Folder Include="src\" />
     <Folder Include="src\__pycache__\" />
     <Folder Include="tests\" />

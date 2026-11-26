@@ -1,0 +1,145 @@
+format 224
+
+classinstance 128125 class_ref 128255 // Controle
+  name ""   xyz 36.04 4.76 2000 life_line_z 2000
+classinstance 128253 class_ref 141693 // API
+  name ""   xyz 176 4.76 2000 life_line_z 2000
+classinstance 128381 class_ref 135037 // AnalyseurCode
+  name ""   xyz 421.32 4.76 2000 life_line_z 2000
+classinstance 128509 class_ref 135165 // ModuleIA
+  name ""   xyz 572.72 4.76 2000 life_line_z 2000
+classinstance 128637 class_ref 148351 // ReponseModuleAnalyse
+  name ""   xyz 684.64 4.76 2000 life_line_z 2000
+classinstance 128765 class_ref 128383 // ModuleAnalyse
+  name ""   xyz 300.48 4.76 2000 life_line_z 2000
+textcanvas 128893 "TransmissionProjet
+(donneesProjet, fichiers)"
+  xyzwh 75.68 37.72 2020 126 31
+textcanvas 132605 "AnalyseFichiers
+(fichiers)"
+  xyzwh 364.52 138.72 2000 87 28
+textcanvas 132733 "GenerationDocumentation
+(donneesProjet, fichiers)"
+  xyzwh 211.72 91.88 2020 133 34
+textcanvas 132861 "donneesFichier"
+  xyzwh 363.28 192.28 2020 72 13
+textcanvas 133629 "reponse"
+  xyzwh 249.28 539.56 2020 50 15
+textcanvas 133757 "reponse"
+  xyzwh 102.72 576.88 2020 50 15
+fragment 134013 "alt"
+  xyzwh 3.16 277.38 1995 858 264
+  separator 5000
+end
+textcanvas 134141 "EnvoieDonneesProjet(donneesProjet)"
+  xyzwh 361.36 240.56 2040 181 13
+textcanvas 134397 "ReponseModuleAnalyse(err)"
+  xyzwh 376.48 354.6 2020 136 13
+textcanvas 134525 "documentations"
+  xyzwh 388.44 432.48 2020 84 23
+textcanvas 134653 "err = impossible de lire les fichiers"
+  xyzwh 387 308.48 2040 178 22
+textcanvas 134781 "ReponseModuleAnalyse(documentations)"
+  xyzwh 372.56 472.08 2020 198 13
+note 138109 "fusion donneesProjet et donnees Fichier en un JSON"
+  xyzwh 170.32 197.72 2000 135 61
+durationcanvas 134909 classinstance_ref 128125 // :Controle
+  xyzwh 60 66.08 2010 11 25
+end
+durationcanvas 135037 classinstance_ref 128253 // :API
+  xyzwh 195 67.28 2010 11 64
+end
+durationcanvas 135293 classinstance_ref 128765 // :ModuleAnalyse
+  xyzwh 338 119.64 2010 11 60
+end
+durationcanvas 135549 classinstance_ref 128381 // :AnalyseurCode
+  xyzwh 457 169.12 2010 11 48
+end
+durationcanvas 135805 classinstance_ref 128765 // :ModuleAnalyse
+  xyzwh 339 206.96 2010 11 61
+end
+durationcanvas 136061 classinstance_ref 128509 // :ModuleIA
+  xyzwh 597 251.04 2010 11 78
+end
+durationcanvas 136317 classinstance_ref 128765 // :ModuleAnalyse
+  xyzwh 338 318.56 2010 11 57
+end
+durationcanvas 136573 classinstance_ref 128637 // :ReponseModuleAnalyse
+  xyzwh 743 364.36 2010 11 25
+end
+durationcanvas 136829 classinstance_ref 128509 // :ModuleIA
+  xyzwh 597 437.64 2010 11 25
+end
+durationcanvas 136957 classinstance_ref 128765 // :ModuleAnalyse
+  xyzwh 338 436.56 2010 11 71
+end
+durationcanvas 137213 classinstance_ref 128637 // :ReponseModuleAnalyse
+  xyzwh 744 484 2010 11 33
+end
+durationcanvas 137469 classinstance_ref 128765 // :ModuleAnalyse
+  xyzwh 338 548.6 2010 11 25
+end
+durationcanvas 137597 classinstance_ref 128253 // :API
+  xyzwh 195 549.92 2010 11 47
+end
+durationcanvas 137853 classinstance_ref 128125 // :Controle
+  xyzwh 59 585.92 2010 11 25
+end
+msg 135165 asynchronous
+  from durationcanvas_ref 134909
+  to durationcanvas_ref 135037
+  yz 67 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 135421 asynchronous
+  from durationcanvas_ref 135037
+  to durationcanvas_ref 135293
+  yz 120 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 135677 asynchronous
+  from durationcanvas_ref 135293
+  to durationcanvas_ref 135549
+  yz 169 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 135933 return
+  from durationcanvas_ref 135549
+  to durationcanvas_ref 135805
+  yz 206 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 136189 asynchronous
+  from durationcanvas_ref 135805
+  to durationcanvas_ref 136061
+  yz 251 2045 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 136445 return
+  from durationcanvas_ref 136061
+  to durationcanvas_ref 136317
+  yz 318 2045 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 136701 asynchronous
+  from durationcanvas_ref 136317
+  to durationcanvas_ref 136573
+  yz 364 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 137085 return
+  from durationcanvas_ref 136829
+  to durationcanvas_ref 136957
+  yz 443 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 137341 asynchronous
+  from durationcanvas_ref 136957
+  to durationcanvas_ref 137213
+  yz 484 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 137725 return
+  from durationcanvas_ref 137469
+  to durationcanvas_ref 137597
+  yz 549 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+msg 137981 return
+  from durationcanvas_ref 137597
+  to durationcanvas_ref 137853
+  yz 585 2025 unspecifiedmsg
+  show_full_operations_definition default show_class_of_operation default drawing_language default show_context_mode default
+line 138237 -_-_
+  from ref 138109 z 2011 to ref 135805
+end
