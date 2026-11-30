@@ -1,5 +1,57 @@
 {
-  {
+  "Item": {
+    "attributs": {
+      "self.key": "key",
+      "self.value": "value"
+    },
+    "methodes": {
+      "__init__": {
+        "arguments": [
+          "self",
+          "key",
+          "value"
+        ]
+      }
+    }
+  },
 
+  "HashTable": {
+    "attributs": {
+      "self.size": "size"
+    },
+    "methodes": {
+      "__init__": {
+        "arguments": [
+          "self",
+          "size"
+        ]
+      },
+      "_hash_function": {
+        "arguments": [
+          "self",
+          "key"
+        ]
+      },
+      "set": {
+        "arguments": [
+          "self",
+          "key",
+          "value"
+        ]
+      },
+      "get": {
+        "arguments": [
+          "self",
+          "key"
+        ]
+      },
+      "remove": {
+        "arguments": [
+          "self",
+          "key"
+        ]
+      }
+    },
+    "return": "key % self.size"
   }
 }
