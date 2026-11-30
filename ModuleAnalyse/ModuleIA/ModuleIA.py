@@ -1,16 +1,5 @@
 from torch import nn, Dataset
-
-
-class ModeleIA(nn.Module):
-    def __init__(self):
-        pass
-    
-    #fonction permettant d'entrainer le modèle sur un jeu de données en particulier
-    def train(self, fonction_perte, donnees_entrainement, algo_optimisation):
-        pass
-
-    def save_state(self):
-        pass
+import torch 
 
 class CreationDonneesEntrainementIA:
     pass
@@ -27,3 +16,14 @@ class DonneesEntrainementIA(Dataset):
         x = self.target[idx]
         y = self.feature[idx]
         return (x, y)
+
+class ModeleIA(nn.Module):
+    def __init__(self):
+        pass
+    
+    #fonction permettant d'entrainer le modèle sur un jeu de données en particulier
+    def train(self, donnees_entrainement: DonneesEntrainementIA, fonction_perte = nn.CrossEntropyLoss, algo_optimisation = torch.optim.SGD):
+        pass
+
+    def save_state(self):
+        pass

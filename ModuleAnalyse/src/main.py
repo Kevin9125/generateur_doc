@@ -1,5 +1,4 @@
 from core.AnalyseurCode import AnalyseurCode
-from core.CreationDonneesEntrainementIA import CreationDonneesEntrainementIA
 
 import json
 import jsondiff
@@ -9,10 +8,11 @@ from jsondiff import diff
 def main() -> None:
 
     analyseur = AnalyseurCode()
-    test_fichier = ["src/main.py"]
+    test_fichier = ["tests/classes_tests/classe_test1.py"]
     list_vide = []
     verif_data = ""
     analyseur.AnalyseFichiers(test_fichier)
+    
 
     #with open("./tests/verif_json_solo.json", "r") as f:
         #verif_data = f.read()

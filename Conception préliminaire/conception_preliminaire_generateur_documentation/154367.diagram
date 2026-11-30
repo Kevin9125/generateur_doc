@@ -24,7 +24,7 @@ textcanvas 130815 "Enregistrement(emplacement)"
   xyzwh 510 247 2030 216 13
 fragment 130943 "alt"
   xyzwh 329 284 1970 477 166
-  separator 5051
+  separator 5050
 end
 textcanvas 131839 "[echec de l'operation]"
   xyzwh 342 319 2000 104 13

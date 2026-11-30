@@ -532,6 +532,11 @@ format 224
       classdiagramsettings draw_all_relations no member_max_width 0 end
       size A4
     end
+
+    classdiagram 167293 "ModuleIA"
+      classdiagramsettings member_max_width 0 end
+      size A4
+    end
   end
 
   classview 128255 "classes"
@@ -773,7 +778,7 @@ format 224
 	relation 135165 *-->
 	  a role_name "" private
 	    classrelation_ref 135421 // <directional composition>
-	  b parent class_ref 135165 // ModuleIA
+	  b parent class_ref 135165 // ModeleIA
       end
 
       attribute 141949 "analyseur"
@@ -788,7 +793,7 @@ format 224
       end
 
       attribute 142077 "ia"
-	private type class_ref 135165 // ModuleIA
+	private type class_ref 135165 // ModeleIA
 	cpp_decl ""
 	java_decl ""
 	php_decl ""
@@ -1287,7 +1292,7 @@ ${members}};
       end
     end
 
-    class 135165 "ModuleIA"
+    class 135165 "ModeleIA"
       visibility package 
       cpp_decl ""
       java_decl ""
@@ -1301,6 +1306,41 @@ ${members}};
 	public explicit_return_type "Liste de Fichier"
 	nparams 1
 	  param in name "donneesProjet" explicit_type "JSON"
+	
+	
+	
+	
+	
+      end
+
+      classrelation 156669 // <association>
+	relation 155901 ----
+	  a role_name "" private
+	    classrelation_ref 156669 // <association>
+	  b role_name "" private
+	    classrelation_ref 156797 // <association>
+      end
+
+      classrelation 157053 // <association>
+	relation_ref 156029 // <association>
+      end
+
+      operation 165501 "train"
+	public explicit_return_type "None"
+	nparams 3
+	  param in name "donnees_entrainement" type class_ref 162045 // DonneesEntrainementIA
+	  param in name "fonction_perte" explicit_type ""
+	  param in name "algo_optimisation" explicit_type ""
+	
+	
+	
+	
+	
+      end
+
+      operation 165629 "save_state"
+	public explicit_return_type "None"
+	nparams 0
 	
 	
 	
@@ -1341,6 +1381,14 @@ ${members}};
 	
 	
 	
+      end
+
+      classrelation 156925 // <association>
+	relation 156029 ----
+	  a role_name "" private
+	    classrelation_ref 156925 // <association>
+	  b role_name "" private
+	    classrelation_ref 157053 // <association>
       end
     end
 
@@ -1635,6 +1683,43 @@ ${members}};
 	  b parent class_ref 154749 // Parsers
       end
     end
+
+    class 162045 "DonneesEntrainementIA"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 156797 // <association>
+	relation_ref 155901 // <association>
+      end
+
+      attribute 148861 "feature"
+	private explicit_type ""
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 148989 "target"
+	private explicit_type ""
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+    end
   end
 
   usecaseview 128127 "Acteurs"
@@ -1812,4 +1897,6 @@ ${members}};
     artifact 128381 "Module d'analyse"
     end
   end
+
+  package_ref 134781 // ModuleIA
 end

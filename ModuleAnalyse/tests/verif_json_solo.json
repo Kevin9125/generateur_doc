@@ -1,5 +1,17 @@
 {
-    {
-
+  "Item": {
+    "attributs": {
+      "self.key": "key",
+      "self.value": "value"
+    },
+    "methodes": {
+      "__init__": {
+        "arguments": [
+          "self",
+          "key",
+          "value"
+        ]
+      }
     }
+  }
 }
