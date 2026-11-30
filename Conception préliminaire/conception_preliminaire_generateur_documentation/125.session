@@ -1,4 +1,4 @@
-window_sizes 1920 1031 355 1560 985 0
+window_sizes 1920 1057 355 1560 1011 0
 
 diagrams
   sequencediagram_ref 154367 // EnregistrerLaDocumentation
@@ -15,24 +15,18 @@ diagrams
     1248 808 100 A4 0 0
   sequencediagram_ref 160765 // GenerationDocumentation
     1248 808 68 A4 0 0
-  active  classdiagram_ref 141183 // Application
-    1560 985 68 A4 0 0
+  classdiagram_ref 141183 // Application
+    1560 985 66 A4 0 0
+  active  classdiagram_ref 167293 // ModuleIA
+    1560 1011 100 A4 0 0
 end
 show_stereotypes
-selected operation_ref 156413 // ParseFiles
+selected operation_ref 165629 // save_state
 open
   usecaseview_ref 128125 // diagramme de cas d'utilisation
   classview_ref 128127 // diagramme de classe + diagramme de sequence
-  class_ref 128255 // Controle
-  class_ref 128383 // ModuleAnalyse
-  class_ref 134911 // Documentation
-  operation_ref 128255 // MettreAJourAffichage
-  class_ref 155007 // FenetreAffichageDocumentation
-  class_ref 141693 // API
-  class_ref 154749 // Parsers
+  class_ref 135165 // ModeleIA
+  class_ref 162045 // DonneesEntrainementIA
   usecaseview_ref 128127 // Acteurs
-  component_ref 128637 // Application
-  component_ref 135165 // Module Analyse
-  deploymentview_ref 128125 // diagramme de deploiement
 end
 end

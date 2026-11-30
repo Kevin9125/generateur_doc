@@ -2,111 +2,103 @@ format 224
 
 classcanvas 128127 class_ref 128127 // GestionnaireFenetres
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyzwh 455.228 80.2288 2000 366 55
+  xyzwh 455.188 78.9488 2000 364 55
 end
 classcanvas 128255 class_ref 128255 // Controle
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 13.0102 334.781 2000
+  xyz 12.6902 335.461 2000
 end
 classcanvas 128383 class_ref 128383 // ModuleAnalyse
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 17.4643 615.469 2000
+  xyz 15.0243 614.169 2000
 end
 classcanvas 128511 class_ref 134911 // Documentation
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 393.92 302.239 2000
+  xyz 394.08 302.279 2000
 end
 textcanvas 129149 "0..*"
-  xyzwh 208.659 246.838 2011 30 20
+  xyzwh 209.459 247.438 2011 30 20
 textcanvas 129277 "0..*"
-  xyzwh 194.745 310.87 2011 24 14
+  xyzwh 195.345 311.07 2011 24 14
 textcanvas 129405 "0..*"
-  xyzwh 156.655 406.33 2011 36 14
+  xyzwh 157.055 405.53 2011 36 14
 textcanvas 129533 "0..*"
-  xyzwh 167.239 737.657 2011 29 15
+  xyzwh 167.839 737.057 2011 29 15
 classcanvas 129535 class_ref 148351 // ReponseModuleAnalyse
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 631.874 608.958 2000
+  xyz 630.594 609.638 2000
 end
 textcanvas 129661 "0..*"
-  xyzwh 607.405 647.122 2011 26 16
+  xyzwh 606.805 646.522 2011 26 16
 textcanvas 129789 "1"
-  xyzwh 560.157 641.876 2011 29 16
+  xyzwh 560.557 642.276 2011 29 16
 classcanvas 129791 class_ref 154879 // FenetrePrincipale
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 11.5143 124.635 2005
+  xyz 11.3943 123.915 2005
 end
 textcanvas 129917 "1"
-  xyzwh 338.4 351.398 2011 23 24
+  xyzwh 338.8 350.598 2011 23 24
 classcanvas 129919 class_ref 155007 // FenetreAffichageDocumentation
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 458.859 182.744 2000
+  xyz 458.659 183.264 2000
 end
 textcanvas 130045 "0..*"
-  xyzwh 358.515 384.128 2011 34 22
+  xyzwh 358.515 383.528 2011 34 22
 textcanvas 130301 "0..*"
-  xyzwh 642.082 163.33 2000 26 14
+  xyzwh 642.482 162.73 2000 26 14
 textcanvas 130685 "0..*"
-  xyzwh 639.153 130.29 2006 29 17
+  xyzwh 639.953 130.09 2006 29 17
 textcanvas 130813 "0..*"
-  xyzwh 420.779 148.702 2006 30 18
+  xyzwh 420.779 148.902 2006 30 18
 textcanvas 130941 "0..*"
-  xyzwh 469.493 134.704 2000 30 20
+  xyzwh 469.293 135.104 2000 30 20
 classcanvas 131069 class_ref 135037 // AnalyseurCode
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 9.61481 761.382 2000
+  xyz 9.57481 761.902 2000
 end
-packagecanvas 131581 
-  package_ref 128253 // Application
-    xyzwh 2.09577 13.5603 1995 832 460
-end
-classcanvas 131709 class_ref 135165 // ModuleIA
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 367.324 760.91 2000
-end
-textcanvas 131965 "0..*"
-  xyzwh 508.686 733.9 2011 29 15
 textcanvas 132093 "1"
-  xyzwh 131.704 708.465 2011 26 14
-textcanvas 132221 "1"
-  xyzwh 342.654 707.376 2011 26 14
-packagecanvas 132477 
-  package_ref 128125 // Module d'Analyse
-    xyzwh -13.1457 569.201 1995 845 534
-end
+  xyzwh 132.104 707.865 2011 26 14
 classcanvas 133757 class_ref 141693 // API
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyzwh -6.15337 493.688 2000 551 55
+  xyzwh -12.8134 494.128 2000 550 53
 end
 classcanvas 133887 class_ref 155391 // Window
   classdiagramsettings member_max_width 0 end
-  xyz 125.345 39.4761 2000
+  xyz 126.505 39.5161 2000
 end
 textcanvas 134141 "0..*"
-  xyzwh 208.446 474.315 2006 37 15
+  xyzwh 208.046 474.915 2006 37 15
 textcanvas 134269 "0..*"
-  xyzwh 276.982 549.114 2006 37 15
+  xyzwh 276.382 549.714 2006 37 15
 textcanvas 134397 "0..*"
-  xyzwh 279.457 597.629 2006 21 14
+  xyzwh 279.857 598.029 2006 21 14
 classcanvas 134525 class_ref 154749 // Parsers
   classdiagramsettings show_members_full_definition yes show_members_visibility yes show_members_stereotype yes member_max_width 0 end
-  xyz 70.6879 854.676 2000
+  xyz 70.0879 851.196 2000
 end
 textcanvas 135677 "1"
-  xyzwh 156.379 820.457 2006 29 18
+  xyzwh 158.419 820.777 2006 29 18
 textcanvas 135805 "0..*"
-  xyzwh 160.772 836.793 2006 36 15
+  xyzwh 170.252 838.633 2006 36 15
 classcanvas 135933 class_ref 161661 // ParserPython
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 35.3424 990.084 2005
+  xyz 23.8624 993.404 2005
 end
 classcanvas 136061 class_ref 161789 // ParserC
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 353.102 844.922 2000
+  xyz 354.262 843.762 2000
 end
 classcanvas 136189 class_ref 161917 // ParserRust
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 345.771 984.51 2000
+  xyz 345.731 983.71 2000
+end
+packagecanvas 136829 
+  package_ref 128253 // Application
+    xyzwh 6 0 2011 826 474
+end
+packagecanvas 136957 
+  package_ref 128125 // Module d'Analyse
+    xyzwh 5 569 2005 820 559
 end
 relationcanvas 128893 relation_ref 128253 // <directional composition>
   from ref 128255 z 2001 to ref 128511
@@ -128,13 +120,6 @@ relationcanvas 131453 relation_ref 135037 // <directional composition>
   decenter_begin 261
   decenter_end 563
   from ref 128383 z 2001 to ref 131069
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
-relationcanvas 131837 relation_ref 135165 // <directional composition>
-  decenter_begin 629
-  decenter_end 476
-  from ref 128383 z 2001 to ref 131709
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end

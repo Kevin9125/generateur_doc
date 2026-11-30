@@ -1,0 +1,29 @@
+format 224
+
+classcanvas 128125 class_ref 141693 // API
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 207 19 2000
+end
+packagecanvas 128253 
+  package_ref 134781 // ModuleIA
+    xyzwh 65 106 2000 771 443
+end
+classcanvas 128381 class_ref 135165 // ModeleIA
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 270 195 2005
+end
+classcanvas 128509 class_ref 162045 // DonneesEntrainementIA
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 83 210 2005
+end
+relationcanvas 128637 relation_ref 155901 // <association>
+  from ref 128381 z 2006 to ref 128509
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 128765 relation_ref 156029 // <association>
+  from ref 128125 z 2006 to ref 128381
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+end
