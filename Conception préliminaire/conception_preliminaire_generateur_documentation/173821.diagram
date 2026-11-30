@@ -1,0 +1,94 @@
+format 224
+
+classcanvas 128125 class_ref 161789 // ParserC
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 369.122 448.502 2000
+end
+packagecanvas 128253 
+  package_ref 128125 // Module d'Analyse
+    xyzwh 3.5 166.9 1995 817 611
+end
+textcanvas 128381 "1"
+  xyzwh 165.9 419.9 2006 29 18
+textcanvas 128509 "0..*"
+  xyzwh 296.3 195.3 2006 21 14
+classcanvas 128637 class_ref 161917 // ParserRust
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 355.631 627.85 2000
+end
+classcanvas 128765 class_ref 161661 // ParserPython
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 27.0824 638.944 2005
+end
+classcanvas 128893 class_ref 128383 // ModuleAnalyse
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 12.0243 215.069 2000
+end
+textcanvas 129021 "1"
+  xyzwh 556.5 242.5 2011 29 16
+classcanvas 129149 class_ref 135037 // AnalyseurCode
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 13.7948 357.442 2000
+end
+classcanvas 129277 class_ref 154749 // Parsers
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes show_members_stereotype yes member_max_width 0 end
+  xyz 79.2679 464.536 2000
+end
+textcanvas 129405 "0..*"
+  xyzwh 601.7 245.9 2011 26 16
+textcanvas 129533 "1"
+  xyzwh 136.3 305.7 2011 26 14
+textcanvas 129661 "0..*"
+  xyzwh 168.1 338.7 2011 29 15
+classcanvas 129789 class_ref 148351 // ReponseModuleAnalyse
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 627.694 209.938 2000
+end
+textcanvas 129917 "0..*"
+  xyzwh 180.9 446.5 2006 36 15
+classcanvas 130813 class_ref 141693 // API
+  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
+  xyz 219.6 37 2006
+end
+textcanvas 131069 "0..*"
+  xyzwh 403.9 90.6 2006 21 14
+relationcanvas 130045 relation_ref 141695 // <directional composition>
+  decenter_begin 569
+  from ref 128893 z 2001 to ref 129789
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130173 relation_ref 155517 // <generalisation>
+  from ref 128125 z 2001 to ref 129277
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130301 relation_ref 155645 // <generalisation>
+  from ref 128637 z 2001 to ref 129277
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130429 relation_ref 148605 // <directional composition>
+  decenter_end 428
+  from ref 129149 z 2001 to ref 129277
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130557 relation_ref 135037 // <directional composition>
+  decenter_begin 261
+  decenter_end 563
+  from ref 128893 z 2001 to ref 129149
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130685 relation_ref 155773 // <generalisation>
+  from ref 128765 z 2006 to ref 129277
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130941 relation_ref 142077 // <association>
+  from ref 130813 z 2007 to ref 128893
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+end

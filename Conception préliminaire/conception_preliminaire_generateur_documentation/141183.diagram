@@ -2,124 +2,63 @@ format 224
 
 classcanvas 128127 class_ref 128127 // GestionnaireFenetres
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyzwh 455.188 78.9488 2000 364 55
+  xyzwh 455.068 78.8488 2000 364 55
 end
 classcanvas 128255 class_ref 128255 // Controle
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 12.6902 335.461 2000
-end
-classcanvas 128383 class_ref 128383 // ModuleAnalyse
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 15.0243 614.169 2000
+  xyz 12.1302 335.061 2000
 end
 classcanvas 128511 class_ref 134911 // Documentation
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 394.08 302.279 2000
+  xyz 394.4 302.839 2000
 end
 textcanvas 129149 "0..*"
-  xyzwh 209.459 247.438 2011 30 20
+  xyzwh 209.34 247.48 2011 30 20
 textcanvas 129277 "0..*"
-  xyzwh 195.345 311.07 2011 24 14
+  xyzwh 195.48 310.86 2011 24 14
 textcanvas 129405 "0..*"
-  xyzwh 157.055 405.53 2011 36 14
-textcanvas 129533 "0..*"
-  xyzwh 167.839 737.057 2011 29 15
-classcanvas 129535 class_ref 148351 // ReponseModuleAnalyse
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 630.594 609.638 2000
-end
-textcanvas 129661 "0..*"
-  xyzwh 606.805 646.522 2011 26 16
-textcanvas 129789 "1"
-  xyzwh 560.557 642.276 2011 29 16
+  xyzwh 156.92 405.38 2011 36 14
 classcanvas 129791 class_ref 154879 // FenetrePrincipale
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 11.3943 123.915 2005
+  xyz 11.4543 123.635 2005
 end
 textcanvas 129917 "1"
-  xyzwh 338.8 350.598 2011 23 24
+  xyzwh 320.42 353.38 2011 23 24
 classcanvas 129919 class_ref 155007 // FenetreAffichageDocumentation
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 458.659 183.264 2000
+  xyz 458.539 183.084 2000
 end
 textcanvas 130045 "0..*"
-  xyzwh 358.515 383.528 2011 34 22
+  xyzwh 375.92 354.94 2011 34 22
 textcanvas 130301 "0..*"
-  xyzwh 642.482 162.73 2000 26 14
+  xyzwh 642.32 162.44 2000 26 14
 textcanvas 130685 "0..*"
-  xyzwh 639.953 130.09 2006 29 17
+  xyzwh 639.74 130.04 2006 29 17
 textcanvas 130813 "0..*"
-  xyzwh 420.779 148.902 2006 30 18
+  xyzwh 419.72 148.48 2006 30 18
 textcanvas 130941 "0..*"
-  xyzwh 469.293 135.104 2000 30 20
-classcanvas 131069 class_ref 135037 // AnalyseurCode
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 9.57481 761.902 2000
-end
-textcanvas 132093 "1"
-  xyzwh 132.104 707.865 2011 26 14
+  xyzwh 469.14 134.52 2000 30 20
 classcanvas 133757 class_ref 141693 // API
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyzwh -12.8134 494.128 2000 550 53
+  xyzwh 68.7266 552.148 2000 550 53
 end
 classcanvas 133887 class_ref 155391 // Window
   classdiagramsettings member_max_width 0 end
-  xyz 126.505 39.5161 2000
+  xyz 126.825 39.5761 2000
 end
 textcanvas 134141 "0..*"
-  xyzwh 208.046 474.915 2006 37 15
-textcanvas 134269 "0..*"
-  xyzwh 276.382 549.714 2006 37 15
-textcanvas 134397 "0..*"
-  xyzwh 279.857 598.029 2006 21 14
-classcanvas 134525 class_ref 154749 // Parsers
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes show_members_stereotype yes member_max_width 0 end
-  xyz 70.0879 851.196 2000
-end
-textcanvas 135677 "1"
-  xyzwh 158.419 820.777 2006 29 18
-textcanvas 135805 "0..*"
-  xyzwh 170.252 838.633 2006 36 15
-classcanvas 135933 class_ref 161661 // ParserPython
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 23.8624 993.404 2005
-end
-classcanvas 136061 class_ref 161789 // ParserC
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 354.262 843.762 2000
-end
-classcanvas 136189 class_ref 161917 // ParserRust
-  classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 345.731 983.71 2000
-end
+  xyzwh 269.08 529.98 2006 37 15
 packagecanvas 136829 
   package_ref 128253 // Application
-    xyzwh 6 0 2011 826 474
-end
-packagecanvas 136957 
-  package_ref 128125 // Module d'Analyse
-    xyzwh 5 569 2005 820 559
+    xyzwh 6.44 -0.12 2011 826 474
 end
 relationcanvas 128893 relation_ref 128253 // <directional composition>
   from ref 128255 z 2001 to ref 128511
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end
-relationcanvas 129663 relation_ref 141695 // <directional composition>
-  decenter_begin 570
-  from ref 128383 z 2001 to ref 129535
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
 relationcanvas 130557 relation_ref 128509 // <association>
   from ref 128127 z 2001 to ref 129919
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
-relationcanvas 131453 relation_ref 135037 // <directional composition>
-  decenter_begin 261
-  decenter_end 563
-  from ref 128383 z 2001 to ref 131069
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end
@@ -143,34 +82,8 @@ relationcanvas 133885 relation_ref 141949 // <association>
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end
-relationcanvas 134013 relation_ref 142077 // <association>
-  from ref 133757 z 2001 to ref 128383
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
 relationcanvas 134015 relation_ref 150783 // <generalisation>
   from ref 129791 z 2006 to ref 133887
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
-relationcanvas 135037 relation_ref 148605 // <directional composition>
-  decenter_end 428
-  from ref 131069 z 2001 to ref 134525
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
-relationcanvas 136317 relation_ref 155517 // <generalisation>
-  from ref 136061 z 2001 to ref 134525
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
-relationcanvas 136445 relation_ref 155645 // <generalisation>
-  from ref 136189 z 2001 to ref 134525
-  no_role_a no_role_b
-  no_multiplicity_a no_multiplicity_b
-end
-relationcanvas 136573 relation_ref 155773 // <generalisation>
-  from ref 135933 z 2006 to ref 134525
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end

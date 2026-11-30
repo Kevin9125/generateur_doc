@@ -1,6 +1,6 @@
 format 224
 "Module d'Analyse" // Module d'Analyse
-  revision 3
+  revision 4
   modified_by 125 "K�vin"
   // class settings
   
@@ -30,4 +30,531 @@ format 224
   activitydiagramsettings
    end
   
+  classview 128125 "diagramme de classe + diagramme de sequence"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    classdiagram 173821 "ModuleAnalyse"
+      classdiagramsettings member_max_width 0 end
+      size A4
+    end
+  end
+
+  classview 128381 "classes"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    class 148351 "ReponseModuleAnalyse"
+      visibility package stereotype "struct"
+      cpp_decl "${comment}${template}struct ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl "${comment}struct ${name} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      attribute 128127 "chemin"
+	public explicit_type "Array<string>"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+	comment "liste des chemins des fichier créer par le module d'analyse"
+      end
+
+      attribute 128255 "msg"
+	public explicit_type "string"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+	comment "message lié a la création des documentations envoyé par le module d'analyse"
+      end
+
+      attribute 128383 "nb_documentation"
+	public explicit_type "int"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+	comment "nombre de documentation créer par le module d'analyse"
+      end
+
+      attribute 128125 "retour_code"
+	public explicit_type "byte"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+	comment "0 si la documentation à été créer 
+-1 si il y a eu une erreur"
+      end
+
+      attribute 142333 "list_documentation"
+	private explicit_type "List<Fichier>"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+    end
+
+    class 135037 "AnalyseurCode"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 143229 "AnalyseFichiers"
+	public explicit_return_type "JSON"
+	nparams 1
+	  param in name "fichiers" explicit_type "List<Fichiers>"
+	
+	
+	
+	
+	
+      end
+
+      operation 143357 "AnalyseFichiers"
+	public explicit_return_type "JSON"
+	nparams 1
+	  param in name "fichier" explicit_type "Fichier"
+	
+	
+	
+	
+	
+      end
+
+      classrelation 149373 // <directional composition>
+	relation 148605 *-->
+	  a role_name "" private
+	    classrelation_ref 149373 // <directional composition>
+	  b parent class_ref 154749 // Parsers
+      end
+    end
+
+    class 161917 "ParserRust"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 164733 "ParseFiles"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "contenu" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+
+      operation 164861 "RegisterClass"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 164989 "RegisterFunction"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 165117 "RegisterAttributs"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 165245 "RegisterReturn"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      classrelation 156413 // <generalisation>
+	relation 155645 ---|>
+	  a public
+	    classrelation_ref 156413 // <generalisation>
+	  b parent class_ref 154749 // Parsers
+      end
+    end
+
+    class 161789 "ParserC"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 164093 "ParseFiles"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "contenu" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+
+      operation 164221 "RegisterClass"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 164349 "RegisterFunction"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 164477 "RegisterAttributs"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 164605 "RegisterReturn"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      classrelation 156285 // <generalisation>
+	relation 155517 ---|>
+	  a public
+	    classrelation_ref 156285 // <generalisation>
+	  b parent class_ref 154749 // Parsers
+      end
+    end
+
+    class 161661 "ParserPython"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 163453 "ParseFiles"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "contenu" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+
+      operation 163581 "RegisterClass"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 163709 "RegisterFunction"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 163837 "RegisterAttributs"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 163965 "RegisterReturn"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      classrelation 156541 // <generalisation>
+	relation 155773 ---|>
+	  a public
+	    classrelation_ref 156541 // <generalisation>
+	  b parent class_ref 154749 // Parsers
+      end
+    end
+
+    class 154749 "Parsers"
+      abstract visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 156413 "ParseFiles"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "contenu" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+
+      operation 162941 "RegisterClass"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 163069 "RegisterFunction"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 163197 "RegisterAttributs"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 163325 "RegisterReturn"
+	abstract cpp_virtual public explicit_return_type "dict"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 165373 "NettoyageStr"
+	public explicit_return_type "string"
+	nparams 1
+	  param in name "contenu" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+    end
+
+    class 128383 "ModuleAnalyse"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 141439 // <association>
+	relation_ref 141311 // <association>
+      end
+
+      classrelation 142079 // <directional composition>
+	relation 141695 *-->
+	  a role_name "" private
+	    classrelation_ref 142079 // <directional composition>
+	  b parent class_ref 148351 // ReponseModuleAnalyse
+      end
+
+      operation 128381 "GenerationDocumentation"
+	public return_type class_ref 148351 // ReponseModuleAnalyse
+	nparams 2
+	  param in name "donneesProjet" explicit_type "Json"
+	  param in name "fichiers" explicit_type "List<Fichiers>"
+	
+	
+	
+	
+	
+      end
+
+      classrelation 135293 // <directional composition>
+	relation 135037 *-->
+	  a role_name "" private
+	    classrelation_ref 135293 // <directional composition>
+	  b parent class_ref 135037 // AnalyseurCode
+      end
+
+      classrelation 135421 // <directional composition>
+	relation 135165 *-->
+	  a role_name "" private
+	    classrelation_ref 135421 // <directional composition>
+	  b parent class_ref 135165 // ModeleIA
+      end
+
+      attribute 141949 "analyseur"
+	private type class_ref 135037 // AnalyseurCode
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 142077 "ia"
+	private type class_ref 135165 // ModeleIA
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 142205 "reponse"
+	private type class_ref 148351 // ReponseModuleAnalyse
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 142845 // <association>
+	relation_ref 142077 // <association>
+      end
+    end
+  end
 end

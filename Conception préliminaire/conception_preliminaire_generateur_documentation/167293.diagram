@@ -10,12 +10,24 @@ packagecanvas 128253
 end
 classcanvas 128381 class_ref 135165 // ModeleIA
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 270 195 2005
+  xyz 69 288 2005
 end
 classcanvas 128509 class_ref 162045 // DonneesEntrainementIA
   classdiagramsettings show_members_full_definition yes show_members_visibility yes member_max_width 0 end
-  xyz 83 210 2005
+  xyz 85 164 2005
 end
+classcanvas 128893 class_ref 168573 // nn.Module
+  classdiagramsettings member_max_width 0 end
+  xyz 332 152 2005
+end
+textcanvas 129149 "0..*"
+  xyzwh 244 207 2011 20 13
+textcanvas 129277 "0..*"
+  xyzwh 355 270.5 2011 20 13
+textcanvas 129405 "0..*"
+  xyzwh 456 66.5 2011 29 17
+textcanvas 129533 "0..*"
+  xyzwh 455 267.5 2011 26 18
 relationcanvas 128637 relation_ref 155901 // <association>
   from ref 128381 z 2006 to ref 128509
   no_role_a no_role_b
@@ -23,6 +35,11 @@ relationcanvas 128637 relation_ref 155901 // <association>
 end
 relationcanvas 128765 relation_ref 156029 // <association>
   from ref 128125 z 2006 to ref 128381
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 129021 relation_ref 162557 // <generalisation>
+  from ref 128381 z 2006 to ref 128893
   no_role_a no_role_b
   no_multiplicity_a no_multiplicity_b
 end

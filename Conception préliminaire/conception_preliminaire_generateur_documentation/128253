@@ -1,6 +1,6 @@
 format 224
 "Application" // Application
-  revision 3
+  revision 4
   modified_by 125 "Kévin"
   // class settings
   
@@ -30,4 +30,635 @@ format 224
   activitydiagramsettings
    end
   
+  classview 128255 "classes"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    class 128127 "GestionnaireFenetres"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 141567 // <association>
+	relation 141439 ----
+	  a role_name "" private
+	    classrelation_ref 141567 // <association>
+	  b role_name "" private
+	    classrelation_ref 141695 // <association>
+      end
+
+      classrelation 148863 // <association>
+	relation 148351 ----
+	  a role_name "" private
+	    classrelation_ref 148863 // <association>
+	  b role_name "" private
+	    classrelation_ref 148991 // <association>
+      end
+
+      classrelation 150783 // <association>
+	relation_ref 149375 // <association>
+      end
+
+      classrelation 152063 // <association>
+	relation_ref 150271 // <association>
+      end
+
+      classrelation 152703 // <association>
+	relation_ref 150655 // <association>
+      end
+
+      attribute 135293 "fenetre_affichage_documentation"
+	private type class_ref 155007 // FenetreAffichageDocumentation
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      operation 129021 "AffichageDocumentation"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "documentation" type class_ref 134911 // Documentation
+	
+	
+	
+	
+	
+      end
+
+      classrelation 128125 // <association>
+	relation 128125 ----
+	  a role_name "" private
+	    classrelation_ref 128125 // <association>
+	  b role_name "" private
+	    classrelation_ref 128253 // <association>
+      end
+
+      classrelation 128509 // <directional composition>
+	relation 128381 *-->
+	  a role_name "" private
+	    classrelation_ref 128509 // <directional composition>
+	  b parent class_ref 155007 // FenetreAffichageDocumentation
+      end
+
+      classrelation 128637 // <association>
+	relation 128509 ----
+	  a role_name "" private
+	    classrelation_ref 128637 // <association>
+	  b role_name "" private
+	    classrelation_ref 128765 // <association>
+      end
+
+      classrelation 135677 // <association>
+	relation_ref 135293 // <association>
+      end
+
+      classrelation 135933 // <association>
+	relation_ref 135421 // <association>
+      end
+    end
+
+    class 128255 "Controle"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 141311 // <association>
+	relation 141311 ----
+	  a role_name "" private
+	    classrelation_ref 141311 // <association>
+	  b role_name "" private
+	    classrelation_ref 141439 // <association>
+      end
+
+      classrelation 141695 // <association>
+	relation_ref 141439 // <association>
+      end
+
+      classrelation 141823 // <association>
+	relation 141567 ----
+	  a role_name "" private
+	    classrelation_ref 141823 // <association>
+	  b role_name "" private
+	    classrelation_ref 141951 // <association>
+      end
+
+      classrelation 152447 // <association>
+	relation_ref 150527 // <association>
+      end
+
+      operation 128253 "VerificationProjet"
+	public explicit_return_type "bool"
+	nparams 1
+	  param in name "donneesProjet" explicit_type "Json"
+	
+	
+	
+	
+	
+      end
+
+      operation 128509 "VerificationDocumentation"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "documentation" explicit_type "Fichier"
+	
+	
+	
+	
+	
+      end
+
+      classrelation 128381 // <directional composition>
+	relation 128253 *-->
+	  a role_name "" private
+	    classrelation_ref 128381 // <directional composition>
+	  b parent class_ref 134911 // Documentation
+      end
+
+      attribute 141821 "documentations"
+	private explicit_type "List<Documentation>"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 142461 // <association>
+	relation 141949 ----
+	  a role_name "" private
+	    classrelation_ref 142461 // <association>
+	  b role_name "" private
+	    classrelation_ref 142589 // <association>
+      end
+    end
+
+    class 134911 "Documentation"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 141951 // <association>
+	relation_ref 141567 // <association>
+      end
+
+      attribute 134653 "chemin"
+	private explicit_type "string"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 134781 "nom"
+	private explicit_type "string"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 134909 "write"
+	private explicit_type "bit"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 135037 "read"
+	private explicit_type "bit"
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      operation 128765 "Documentation"
+	public explicit_return_type "void"
+	nparams 4
+	  param in name "nom" explicit_type "string"
+	  param in name "chemin" explicit_type "string"
+	  param in name "write" explicit_type "bit"
+	  param in name "read" explicit_type "bit"
+	
+	
+	
+	
+	
+      end
+
+      operation 128893 "Suppression"
+	public explicit_return_type "string"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 136189 "Enregistrement"
+	public explicit_return_type "string"
+	nparams 1
+	  param in name "emplacement" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+
+      operation 136317 "Impression"
+	public explicit_return_type "string"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 136445 "Partager"
+	public explicit_return_type ""
+	nparams 1
+	  param in name "media" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+    end
+
+    class 154879 "FenetrePrincipale"
+      visibility package stereotype "Window"
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 152319 // <association>
+	relation 150527 ----
+	  a role_name "" private
+	    classrelation_ref 152319 // <association>
+	  b role_name "" private
+	    classrelation_ref 152447 // <association>
+      end
+
+      classrelation 152575 // <association>
+	relation 150655 ----
+	  a role_name "" public
+	    classrelation_ref 152575 // <association>
+	  b role_name "" private
+	    classrelation_ref 152703 // <association>
+      end
+
+      classrelation 152831 // <generalisation>
+	relation 150783 ---|>
+	  a public
+	    classrelation_ref 152831 // <generalisation>
+	  b parent class_ref 155391 // Window
+      end
+
+      operation 128127 "Notifie"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "msg" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+
+      operation 128255 "MettreAJourAffichage"
+	public explicit_return_type "void"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 128125 "RecuperationDonneesProjet"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "projet" explicit_type "repertoire"
+	
+	
+	
+	
+	
+      end
+
+      operation 135549 "ReceptionDocumentations"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "documentations" explicit_type "List<Documentation>"
+	
+	
+	
+	
+	
+      end
+
+      operation 135677 "CreationIconeDocumentation"
+	public explicit_return_type ""
+	nparams 1
+	  param in name "documentation" type class_ref 134911 // Documentation
+	
+	
+	
+	
+	
+      end
+
+      classrelation 135549 // <association>
+	relation 135293 ----
+	  a role_name "" private
+	    classrelation_ref 135549 // <association>
+	  b role_name "" private
+	    classrelation_ref 135677 // <association>
+      end
+
+      classrelation 135805 // <association>
+	relation 135421 ----
+	  a role_name "" private
+	    classrelation_ref 135805 // <association>
+	  b role_name "" private
+	    classrelation_ref 135933 // <association>
+      end
+    end
+
+    class 155007 "FenetreAffichageDocumentation"
+      visibility package stereotype "Window"
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 148991 // <association>
+	relation_ref 148351 // <association>
+      end
+
+      classrelation 150655 // <association>
+	relation 149375 ----
+	  a role_name "" private
+	    classrelation_ref 150655 // <association>
+	  b role_name "" private
+	    classrelation_ref 150783 // <association>
+      end
+
+      classrelation 151935 // <association>
+	relation 150271 ----
+	  a role_name "" private
+	    classrelation_ref 151935 // <association>
+	  b role_name "" private
+	    classrelation_ref 152063 // <association>
+      end
+
+      classrelation 152191 // <generalisation>
+	relation 150399 ---|>
+	  a public
+	    classrelation_ref 152191 // <generalisation>
+	  b parent class_ref 154879 // FenetrePrincipale
+      end
+
+      operation 135805 "FenetreAffichageDocumentation"
+	public explicit_return_type ""
+	nparams 1
+	  param in name "documentation" type class_ref 134911 // Documentation
+	
+	
+	
+	
+	
+      end
+
+      operation 135933 "Notifie"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "msg" explicit_type "string"
+	
+	
+	
+	
+	
+      end
+
+      operation 136061 "MettreAJourAffichage"
+	public explicit_return_type "void"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      classrelation 128253 // <association>
+	relation_ref 128125 // <association>
+      end
+
+      classrelation 128765 // <association>
+	relation_ref 128509 // <association>
+      end
+    end
+
+    class 155391 "Window"
+      abstract visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+
+    class 128125 "DonneesProjet"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+
+    class 128253 "Repertoire"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+
+    class 128381 "FichiersProjet"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+
+    class 128509 "DonneesFichiers"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+
+    class 148221 "List"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+  end
+
+  classview 128127 "diagramme de classe + diagramme de sequence"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    sequencediagram 128127 "Importer un projet"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    sequencediagram 160765 "GenerationDocumentation"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    sequencediagram 134655 "ReceptionDocumentation"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    sequencediagram 141311 "AfficherLaDocumentation"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    sequencediagram 147839 "SupprimerUnFichier"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    sequencediagram 154367 "EnregistrerLaDocumentation"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    sequencediagram 160895 "ImprimerLaDocumentation"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    sequencediagram 134653 "PartagerLaDocumentation"
+      sequencediagramsettings end
+      overlapping_bars size A4
+    end
+
+    classdiagram 141183 "Application"
+      classdiagramsettings draw_all_relations no member_max_width 0 end
+      size A4
+    end
+
+  end
 end

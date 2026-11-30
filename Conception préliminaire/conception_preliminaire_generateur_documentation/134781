@@ -1,6 +1,6 @@
 format 224
 "ModuleIA" // ModuleIA
-  revision 1
+  revision 2
   modified_by 125 "Kévin"
   // class settings
   
@@ -30,4 +30,165 @@ format 224
   activitydiagramsettings
    end
   
+  classview 128253 "diagramme de classe + diagramme de sequence"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    classdiagram 167293 "ModuleIA"
+      classdiagramsettings member_max_width 0 end
+      size A4
+    end
+  end
+
+  classview 128509 "classes"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    class 162045 "DonneesEntrainementIA"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 156797 // <association>
+	relation_ref 155901 // <association>
+      end
+
+      attribute 148861 "feature"
+	private explicit_type ""
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 148989 "target"
+	private explicit_type ""
+	cpp_decl ""
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+    end
+
+    class 135165 "ModeleIA"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 142973 "EnvoieDonneesProjet"
+	public explicit_return_type "Liste de Fichier"
+	nparams 1
+	  param in name "donneesProjet" explicit_type "JSON"
+	
+	
+	
+	
+	
+      end
+
+      classrelation 156669 // <association>
+	relation 155901 ----
+	  a role_name "" private
+	    classrelation_ref 156669 // <association>
+	  b role_name "" private
+	    classrelation_ref 156797 // <association>
+      end
+
+      classrelation 157053 // <association>
+	relation_ref 156029 // <association>
+      end
+
+      operation 165501 "train"
+	public explicit_return_type "None"
+	nparams 3
+	  param in name "donnees_entrainement" type class_ref 162045 // DonneesEntrainementIA
+	  param in name "fonction_perte" explicit_type ""
+	    defaultvalue "nn.CrossEntropyLoss"
+	  param in name "algo_optimisation" explicit_type ""
+	    defaultvalue "torch.optim.SGD"
+	
+	
+	
+	
+	
+      end
+
+      operation 165629 "save_state"
+	public explicit_return_type "None"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      classrelation 163581 // <generalisation>
+	relation 162557 ---|>
+	  a public
+	    classrelation_ref 163581 // <generalisation>
+	  b parent class_ref 168573 // nn.Module
+      end
+    end
+
+    class 168573 "nn.Module"
+      visibility package 
+      cpp_decl ""
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+  end
 end
