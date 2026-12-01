@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="../ModuleIA/ModuleIA.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="18c875db-c646-4fdb-8f18-57a14aec230c">
+    <Build Project="false" />
+  </Project>
   <Project Path="ModuleAnalyse.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="d458256b-b458-41c6-ba76-b3972c1cbbca">
     <Build Project="false" />
   </Project>
