@@ -31,8 +31,8 @@
     <Compile Include="core\__init__.py" />
     <Compile Include="src\main.py" />
     <Compile Include="src\__init__.py" />
-    <Compile Include="tests\classes_tests\classe_test1.py" />
-    <Compile Include="tests\test_AnalyseurCode.py" />
+    <Compile Include="tests\fichiers_test\test.py" />
+    <Compile Include="tests\test_VerificationFichiers.py" />
     <Compile Include="tests\__init__.py" />
   </ItemGroup>
   <ItemGroup>
@@ -41,7 +41,7 @@
     <Folder Include="src\" />
     <Folder Include="src\__pycache__\" />
     <Folder Include="tests\" />
-    <Folder Include="tests\classes_tests\" />
+    <Folder Include="tests\fichiers_test\" />
     <Folder Include="tests\__pycache__\" />
   </ItemGroup>
   <ItemGroup>
@@ -58,8 +58,8 @@
     <Content Include="src\__pycache__\AnalyseurCode.cpython-311.pyc" />
     <Content Include="src\__pycache__\Result.cpython-311.pyc" />
     <Content Include="src\__pycache__\__init__.cpython-311.pyc" />
-    <Content Include="tests\classes_tests\classe_test2.rs" />
-    <Content Include="tests\classes_tests\test3.txt" />
+    <Content Include="tests\fichiers_test\test.rs" />
+    <Content Include="tests\fichiers_test\test.txt" />
     <Content Include="tests\verif_json_plusieurs.json" />
     <Content Include="tests\verif_json_solo.json" />
     <Content Include="tests\__pycache__\test1.cpython-311.pyc" />
