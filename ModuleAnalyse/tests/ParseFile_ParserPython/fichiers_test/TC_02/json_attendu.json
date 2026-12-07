@@ -1,0 +1,18 @@
+{
+  "classe_test": {
+    "attributs": [],
+    "methodes": {
+      "__init__": {
+        "arguments": ["self"]
+      },
+
+      "counter": {
+        "arguments": [ "self", "number", "wall"]
+       }
+     }
+   }
+ }
+
+
+
+

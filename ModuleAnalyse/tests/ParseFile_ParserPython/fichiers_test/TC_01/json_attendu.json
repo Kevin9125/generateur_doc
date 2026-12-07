@@ -1,0 +1,34 @@
+{
+  "Objectif": {
+    "attributs": ["self.image", "self.vie", "self.objet_x", "self.objet_y"],
+    "methodes": {
+      "__init__": {
+        "arguments": [ "self", "image", "vie", "objet_x", "objet_y" ]
+      },
+
+      "is_take": {
+        "arguments": [ "self" ],
+        "retour": "self.image"
+      },
+
+      "get_image": {
+        "arguments": [ "self" ],
+        "retour": "self.image"
+      },
+
+      "get_X": {
+        "arguments": [ "self" ],
+        "retour": "self.objet_x"
+      },
+
+      "get_Y": {
+        "arguments": [ "self" ],
+        "retour": "self.objet_y"
+      }
+    }
+  }
+}
+
+
+
+

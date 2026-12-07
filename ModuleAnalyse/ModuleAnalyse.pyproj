@@ -31,6 +31,19 @@
     <Compile Include="core\__init__.py" />
     <Compile Include="src\main.py" />
     <Compile Include="src\__init__.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_01\json_attendu.json" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_01\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_02\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_03\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_04\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_05\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_06\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_07\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_08\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\fichiers_test\TC_09\classe_test.py" />
+    <Compile Include="tests\ParseFile_ParserPython\test_ParseFile_Python.py">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="tests\VerificationFichiers\fichiers_test\test.py" />
     <Compile Include="tests\VerificationFichiers\test_VerificationFichiers.py" />
     <Compile Include="tests\__init__.py" />
@@ -45,6 +58,14 @@
     <Folder Include="tests\ParseFile_ParserC\fichiers_test\" />
     <Folder Include="tests\ParseFile_ParserC\fichiers_test\TC_01\" />
     <Folder Include="tests\ParseFile_ParserPython\fichiers_test\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_03\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_04\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_05\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_06\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_07\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_08\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_09\" />
+    <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_02\" />
     <Folder Include="tests\ParseFile_ParserPython\fichiers_test\TC_01\" />
     <Folder Include="tests\ParseFile_ParserRust\" />
     <Folder Include="tests\ParseFile_ParserPython\" />
@@ -68,6 +89,14 @@
     <Content Include="src\__pycache__\AnalyseurCode.cpython-311.pyc" />
     <Content Include="src\__pycache__\Result.cpython-311.pyc" />
     <Content Include="src\__pycache__\__init__.cpython-311.pyc" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_02\json_attendu.json" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_03\json_attendu.json" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_04\json_attendu.json" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_05\json_attendu.json" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_06\json_attendu.json" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_07\json_attendu.json" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_08\json_attendu.json" />
+    <Content Include="tests\ParseFile_ParserPython\fichiers_test\TC_09\json_attendu.json" />
     <Content Include="tests\verif_json_plusieurs.json" />
     <Content Include="tests\verif_json_solo.json" />
     <Content Include="tests\__pycache__\test1.cpython-311.pyc" />
