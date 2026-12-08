@@ -9,8 +9,7 @@ import json
 class Parsers(ABC):
     
     def __init__(self):
-        self.list_parsers = []
-
+        pass
 
     def ParseFiles(self, contenu: str):
         

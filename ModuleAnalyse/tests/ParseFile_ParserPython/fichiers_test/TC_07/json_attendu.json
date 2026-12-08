@@ -1,4 +1,11 @@
-
+{
+  "fibonacci": {
+    "type": "Fonction",
+    "décorateur": "lru_cache(maxsize=128)",
+    "attributs": [ "n" ],
+    "retour": "result"
+  }
+}
 
 
 

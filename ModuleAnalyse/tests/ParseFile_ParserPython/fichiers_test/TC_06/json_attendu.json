@@ -1,4 +1,10 @@
-
+{
+  "calculer_moyenne": {
+    "type": "Fonction",
+    "attributs": [ "notes" ],
+    "retour": "moyenne"
+  }
+}
 
 
 

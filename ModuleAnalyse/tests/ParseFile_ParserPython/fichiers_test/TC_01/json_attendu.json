@@ -1,27 +1,33 @@
 {
   "Objectif": {
-    "attributs": ["self.image", "self.vie", "self.objet_x", "self.objet_y"],
+    "type": "Classe",
+    "attributs": [ "self.image", "self.vie", "self.objet_x", "self.objet_y" ],
     "methodes": {
       "__init__": {
+        "type": "Constructeur",
         "arguments": [ "self", "image", "vie", "objet_x", "objet_y" ]
       },
 
       "is_take": {
+        "type": "Methode",
         "arguments": [ "self" ],
         "retour": "self.image"
       },
 
       "get_image": {
+        "type": "Methode",
         "arguments": [ "self" ],
         "retour": "self.image"
       },
 
       "get_X": {
+        "type": "Methode",
         "arguments": [ "self" ],
         "retour": "self.objet_x"
       },
 
       "get_Y": {
+        "type": "Methode",
         "arguments": [ "self" ],
         "retour": "self.objet_y"
       }

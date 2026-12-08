@@ -1,4 +1,41 @@
+{
+  "Parsers": {
+    "type": "Classe abstraite",
+    "attributs": [],
+    "methodes": {
+      "__init__": {
+        "type": "Constructeur",
+        "arguments": [ "self" ]
+      },
 
+      "ParseFiles": {
+        "type": "Methode",
+        "arguments": [ "self", "contenu" ],
+        "retour": "json_module"
+      },
+
+      "RegisterClass": {
+        "type": "Methode abstraite",
+        "arguments": [ "self" ]
+      },
+
+      "RegisterFunction": {
+        "type": "Methode abstraite",
+        "arguments": [ "self" ]
+      },
+
+      "RegisterAttributs": {
+        "type": "Methode abstraite",
+        "arguments": [ "self" ]
+      },
+
+      "RegisterReturn": {
+        "type": "Methode abstraite",
+        "arguments": [ "self" ]
+      }
+    }
+  }
+}
 
 
 

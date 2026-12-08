@@ -1,16 +1,20 @@
 {
   "classe_test": {
+    "type":  "Classe",
     "attributs": [],
     "methodes": {
       "__init__": {
-        "arguments": ["self"]
+        "type": "Constructeur",
+        "arguments": [ "self" ]
       },
 
       "counter": {
-        "arguments": [ "self", "number", "wall"]
-       }
-     }
-   }
+        "type": "Methode",
+        "arguments": [ "self", "number", "wall" ],
+        "retour": "number * wall"
+      }
+    }
+  }
  }
 
 
