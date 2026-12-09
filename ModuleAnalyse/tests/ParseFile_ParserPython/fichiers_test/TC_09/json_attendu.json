@@ -1,33 +1,33 @@
 {
   "CompteBancaire": {
     "type": "Classe",
-    "attributs": [ "self.nom", "self.sold" ],
+    "attributs": ["self.nom", "self.sold"],
     "methodes": {
       "__init__": {
         "type": "Constructeur",
-        "arguments": [ "self", "nom", "solde_initial" ]
+        "arguments": ["self", "nom", "solde_initial"]
       },
 
       "afficher_solde": {
         "type": "Methode",
-        "arguments": [ "self" ]
-      },
+        "arguments": ["self"]
+      }
     }
   },
 
   "deposer": {
     "type": "Fonction",
-    "attributs": [ "compte", "montant" ]
+    "attributs": ["compte", "montant"]
   },
 
   "retirer": {
     "type": "Fonction",
-    "attributs": [ "compte", "montant" ]
+    "attributs": ["compte", "montant"]
   },
 
   "calculer_interets": {
     "type": "Fonction",
-    "attributs": [ "solde", "taux" ],
+    "attributs": ["solde", "taux"],
     "retour": "solde * taux / 100"
   },
 

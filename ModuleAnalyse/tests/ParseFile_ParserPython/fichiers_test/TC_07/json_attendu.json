@@ -2,7 +2,7 @@
   "fibonacci": {
     "type": "Fonction",
     "décorateur": "lru_cache(maxsize=128)",
-    "attributs": [ "n" ],
+    "attributs": ["n"],
     "retour": "result"
   }
 }

@@ -1,7 +1,7 @@
 {
   "calculer_moyenne": {
     "type": "Fonction",
-    "attributs": [ "notes" ],
+    "attributs": ["notes"],
     "retour": "moyenne"
   }
 }

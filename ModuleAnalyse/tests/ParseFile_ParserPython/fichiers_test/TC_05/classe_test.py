@@ -34,7 +34,7 @@ class HashTable(object):
         for index, item in enumerate(self.table[hash_index]):
             if item.key == key:
                 del self.table[hash_index][index]
-                return
+                break
         raise KeyError('Key not found')
 
 

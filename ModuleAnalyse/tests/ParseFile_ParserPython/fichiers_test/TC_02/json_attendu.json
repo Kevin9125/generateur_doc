@@ -5,12 +5,12 @@
     "methodes": {
       "__init__": {
         "type": "Constructeur",
-        "arguments": [ "self" ]
+        "arguments": ["self"]
       },
 
       "counter": {
         "type": "Methode",
-        "arguments": [ "self", "number", "wall" ],
+        "arguments": ["self", "number", "wall"],
         "retour": "number * wall"
       }
     }

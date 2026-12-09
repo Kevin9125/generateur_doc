@@ -1,65 +1,40 @@
 {
   "Item": {
     "type":  "Classe",
-    "attributs": {
-      "self.key": "key",
-      "self.value": "value"
-    },
+    "attributs": ["self.key", "self.value"],
     "methodes": {
       "__init__": {
         "type": "Constructeur",
-        "arguments": [
-          "self",
-          "key",
-          "value"
-        ]
+        "arguments": ["self", "key", "value"]
       }
     }
   },
 
   "HashTable": {
     "type": "Classe",
-    "attributs": {
-      "self.size": "size"
-    },
+    "attributs": ["self.size", "self.table"],
     "methodes": {
       "__init__": {
         "type": "Constructeur",
-        "arguments": [
-          "self",
-          "size"
-        ]
+        "arguments": ["self", "size"]
       },
       "_hash_function": {
         "type": "Methode",
-        "arguments": [
-          "self",
-          "key"
-        ],
+        "arguments": ["self", "key"],
         "retour": "key % self.size"
       },
       "set": {
         "type": "Methode",
-        "arguments": [
-          "self",
-          "key",
-          "value"
-        ],
-        "retour": "self.table[hash_index].append(Item(key, value))"
+        "arguments": ["self", "key", "value"],
       },
       "get": {
         "type": "Methode",
-        "arguments": [
-          "self",
-          "key"
-        ]
+        "arguments": [ "self", "key" ],
+        "retour": "item.value"
       },
       "remove": {
         "type": "Methode",
-        "arguments": [
-          "self",
-          "key"
-        ]
+        "arguments": ["self", "key"]
       }
     }
   }

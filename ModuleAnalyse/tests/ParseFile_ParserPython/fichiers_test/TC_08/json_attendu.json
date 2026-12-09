@@ -1,23 +1,23 @@
 {
   "creer_compte": {
     "type": "Fonction",
-    "attributs": [ "nom", "solde_initial" ],
+    "attributs": ["nom", "solde_initial"],
     "retour": "account"
   },
 
   "afficher_compte": {
     "type": "Fonction",
-    "attributs": [ "compte" ]
+    "attributs": ["compte"]
   },
 
   "deposer": {
     "type": "Fonction",
-    "attributs": [ "compte", "montant" ]
+    "attributs": ["compte", "montant"]
   },
 
   "retirer": {
     "type": "Fonction",
-    "attributs": [ "compte", "montant" ]
+    "attributs": ["compte", "montant"]
   },
 
   "calculer_interets": {

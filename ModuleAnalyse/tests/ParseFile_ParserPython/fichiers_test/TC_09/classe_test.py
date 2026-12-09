@@ -14,10 +14,9 @@ class CompteBancaire:
 def deposer(compte, montant):
     if montant <= 0:
         print("Montant invalide")
-        return
-
-    compte.solde += montant
-    print(f"Dépôt de {montant} € effectué")
+    else:
+        compte.solde += montant
+        print(f"Dépôt de {montant} € effectué")
 
 
 # Fonction pour effectuer un retrait
